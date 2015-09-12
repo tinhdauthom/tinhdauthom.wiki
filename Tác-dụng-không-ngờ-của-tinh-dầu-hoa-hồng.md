@@ -18,4 +18,4 @@ Trước khi sử dụng nên kiểm tra phản ứng kích ứng da bằng mộ
 
 Như vậy, bạn đã vừa được biết thêm tác dụng, cách sử dụng cũng như những lưu ý quan trọng khi sử dụng tinh dầu hoa hồng. Thêm nữa, để có thể sở hữu cho mình một chai tinh dầu đi kèm chiếc đèn xông xinh xắn bạn có thể liên hệ với chúng tôi theo số 0917 09 39 79 hoặc 0979 14 0979 để được tư vấn và lựa chọn ngay hôm nay!
 
-**Nguồn bài viết: [http://tinhdauthom.vn/den-xong-tinh-dau.html](http://tinhdauthom.vn/tin-tuc/73-tac-dung-cua-tinh-dau-hoa-hong.html)**
+**Nguồn bài viết: [Tác dụng và cách dùng tinh dầu hoa hồng hiệu quả](http://tinhdauthom.vn/tin-tuc/73-tac-dung-cua-tinh-dau-hoa-hong.html)**
